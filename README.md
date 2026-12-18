@@ -43,7 +43,7 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 In Twine 2: **Twine → Story Formats → Add**, then paste
 
 ```
-[https://YOUR-USERNAME.github.io/REPO-NAME/format.js](https://demggt-git.github.io/twine-story-format-kindling/myformat.js)
+[https://demggt-git.github.io/twine-story-format-kindling/myformat.js]
 ```
 
 and click **Add**. The format appears in the list as **myformat**.

@@ -15,6 +15,7 @@
 
 <img src="docs/images/saves overlay.png" alt="The Save and Load window with an autosave and manual save slots" width="400" align="top">
 
+<br>
 
 <img src="docs/images/settings_overlay.png" alt="The Settings window with font size, font, theme, fullscreen and quick-time event options" width="400" align="top">
 
@@ -26,9 +27,27 @@
 
 [Twine](https://twinery.org/) is a popular open-source editor for non-linear stories, but what a story can *do* is decided by its **story format**, the JavaScript file that turns passages into a playable HTML page.
 
-This project is a story format written from scratch. Authors get RPG-style building blocks (variables, conditions, random rolls, buttons, meters, notifications, a save system) through a simple `{curly brace}` syntax, and can assemble inventories, skill checks or quick-time events from them without writing complex code. Anyone who does want to write JavaScript or CSS still can, through Twine's own Story JavaScript and Story Stylesheet.
+This project is a story format written from scratch. Authors get RPG-style building blocks (variables, conditions, random rolls, buttons, meters, notifications, a save system) through a simple `{curly brace}` syntax, and can assemble simple inventories, skill checks or quick-time events from them without writing complex code. Anyone who does want to write JavaScript or CSS still can, through Twine's own Story JavaScript and Story Stylesheet.
 
 The format was developed together with **[Kindling](https://demggt-git.itch.io/kindling)**, an RPG-style interactive story. Kindling served as the test bench for every macro and is included in this repository as a worked example.
+
+<div align="center">
+
+<img src="docs/images/Kindling_start.png" alt="Kindling start screen with a custom title menu" width="360" align="top">
+
+<img src="docs/images/kindling_map_with_CSS.png" alt="Interactive city map built with custom CSS and HTML" width="320" align="top">
+
+<img src="docs/images/kindling_appearance_sect.png" alt="Character creation with tabs and radio buttons" width="360" align="top">
+
+<img src="docs/images/kindling_QTE.png" alt="Quick-time event with a draining bar and an unavailable option" width="360" align="top">
+
+<img src="docs/images/kindling_inv.png" alt="Inventory overlay showing quest items" width="360" align="top">
+
+<img src="docs/images/kindling_modified_UIbar.png" alt="Customised bottom bar with Codex, Maps, Journal and Inventory" width="720">
+
+<sub>Kindling uses the format's own macros plus custom CSS and HTML from the story's stylesheet.</sub>
+
+</div>
 
 > This project is the practical part of a diploma thesis at the Department of Electrical and Computer Engineering, University of Patras (see [Thesis](#thesis)).
 

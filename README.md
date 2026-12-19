@@ -13,7 +13,9 @@
 
 <br>
 
-<img src="docs/images/saves_overlay.png" alt="The Save and Load window with an autosave and manual save slots" width="400" align="top">
+<img src="docs/images/saves overlay.png" alt="The Save and Load window with an autosave and manual save slots" width="400" align="top">
+
+
 <img src="docs/images/settings_overlay.png" alt="The Settings window with font size, font, theme, fullscreen and quick-time event options" width="400" align="top">
 
 </div>

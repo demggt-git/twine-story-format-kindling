@@ -70,9 +70,6 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 > This project is the practical part of a diploma thesis at the Department of Electrical and Computer Engineering, University of Patras (see [Thesis](#thesis)).
 
 ## Features
-
-- **One file, zero libraries.** The whole format is a single `format.js` (about 2,000 lines, 93 KB). The only external resource is the optional OpenDyslexic font, loaded from a CDN.
-- **Simple macro syntax** in curly braces, visually distinct from the story text.
 - **Variables** of type string, number and boolean. `$story` variables persist and are saved; `_temporary` variables live for one passage and are never saved.
 - **Conditions** with `is`, `is not`, `>`, `<`, `>=`, `<=`, combined with `and`, `or`, `nor`, with nested `{if}` blocks and conditions on **visit counts**.
 - **Randomness:** random integers and `XdY` dice rolls.
@@ -81,7 +78,6 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 - **Save system:** 8 `localStorage` slots, autosave (`always` or `tagged`), and export/import of saves as JSON files.
 - **Customizable bottom bar** and built-in settings: font size, serif / sans / OpenDyslexic, light and dark theme.
 - **Responsive layout** for desktop and mobile.
-- **Extensible:** per-story CSS, JavaScript and special passages, with no change to the format file.
 
 ## Quick start
 
@@ -90,16 +86,16 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 In Twine 2: **Twine → Story Formats → Add**, then paste
 
 ```
-https://YOUR-USERNAME.github.io/REPO-NAME/format.js
+[https://demggt-git.github.io/twine-story-format-kindling/myformat.js]
 ```
 
-and click **Add**. The format appears in the list as **Example**.
+and click **Add**. The format appears in the list as **myformat**.
 
 Or install it from a local copy: download `format.js`, serve it over `http://localhost`, and add that URL the same way.
 
 ### 2. Use it in a story
 
-Open a story, choose **Story → Details → Story Format → Example**, write your passages and press **Build → Publish to File**. The result is a single, self-contained HTML file you can host anywhere, including itch.io.
+Open a story, choose **Story → Details → Story Format → myformat**, write your passages and press **Build → Publish to File**. The result is a single, self-contained HTML file you can host anywhere, including itch.io.
 
 ### 3. Write your first passage in the Twine editor
 
@@ -126,7 +122,7 @@ The complete author guide, with every macro, its syntax and examples, is in **[`
 [**Kindling**](https://demggt-git.itch.io/kindling) is a choice-based story set in the town of Maurkeme during the Winter Solstice festival. It uses nearly every feature of the format: character creation with radio buttons and tabs, skill allocation, dice-based checks with toast notifications, a quick-time event, an inventory, a journal, a codex and an interactive map.
 
 - ▶️ **Play:** https://demggt-git.itch.io/kindling (password: `1234`)
-- 📂 **Source:** [`examples/kindling/Kindling.twee`](examples/kindling/Kindling.twee). Import it into Twine, or compile it with [Tweego](https://www.motoslave.net/tweego/) after putting the format in Tweego's formats folder.
+- 📂 **Source:** [`examples/Kindling.twee`](examples/Kindling.twee). Import it into Twine, or compile it with [Tweego](https://www.motoslave.net/tweego/) after putting the format in Tweego's formats folder.
 
 ## Repository structure
 
@@ -134,12 +130,11 @@ The complete author guide, with every macro, its syntax and examples, is in **[`
 .
 ├── format.js                  # the story format (add this URL to Twine)
 ├── examples/
-│   └── kindling/
-│       └── Kindling.twee      # the demo story
+│   └── Kindling.twee          # the demo story
+│          
 ├── docs/
 │   ├── macro-reference.md     # author guide (all macros)
 │   └── images/
-├── LICENSE
 └── README.md
 ```
 
@@ -156,7 +151,7 @@ Core Interactive Narrative Functions (Diploma thesis). University of Patras.
 
 ## License
 
-The source code is released under the [MIT License](LICENSE).
+The source code is released under the MIT License.
 
-The story and artwork of *Kindling* are © Dimitra-Athanasia Gougouta, all rights reserved, unless stated otherwise.
+The story and artwork of *Kindling* are © Dimitra-Athanasia Gougouta, all rights reserved.
 

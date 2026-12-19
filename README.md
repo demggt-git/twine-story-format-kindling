@@ -149,9 +149,5 @@ Gougouta, D.A. (2027). Development of a New Story Format for Twine Supporting
 Core Interactive Narrative Functions (Diploma thesis). University of Patras.
 ```
 
-## License
-
-The source code is released under the MIT License.
-
 The story and artwork of *Kindling* are © Dimitra-Athanasia Gougouta, all rights reserved.
 

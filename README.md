@@ -1,15 +1,17 @@
 <div align="center">
 
-# ✦ A Custom Story Format for Twine 2 ✦
+# ✦ A Custom Story Format for Twine 2
 
 **A single-file story format with a general-purpose macro system for interactive fiction: variables, conditions, randomness mechanics, save/load and a customisable UI, with no JavaScript required from the author.**
 
 [![Play the demo](https://img.shields.io/badge/play-Kindling_on_itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://demggt-git.itch.io/kindling)
 ![Twine](https://img.shields.io/badge/Twine-2.x-2b6cb0)
 ![Vanilla JS](https://img.shields.io/badge/vanilla-HTML5%20%2B%20CSS3%20%2B%20JS-f7df1e)
+![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+![Version](https://img.shields.io/badge/version-0.1.67-informational)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-+ (images)
+<img src="docs/images/kindling-screenshots.png" alt="Screenshots of Kindling, the test story built with this format" width="820">
 
 </div>
 
@@ -19,7 +21,7 @@
 
 [Twine](https://twinery.org/) is a popular open-source editor for non-linear stories, but what a story can *do* is decided by its **story format**, the JavaScript file that turns passages into a playable HTML page.
 
-This project is a story format written from scratch. Authors get RPG-style building blocks (variables, conditions, random rolls, buttons, meters, notifications, a save system) through a simple `{curly brace}` syntax, and can assemble simple inventories, skill checks or quick-time events from them without writing complex code. Anyone who does want to write JavaScript or CSS still can, through Twine's own Story JavaScript and Story Stylesheet.
+This project is a story format written from scratch. Authors get RPG-style building blocks (variables, conditions, random rolls, buttons, meters, notifications, a save system) through a simple `{curly brace}` syntax, and can assemble inventories, skill checks or quick-time events from them without writing complex code. Anyone who does want to write JavaScript or CSS still can, through Twine's own Story JavaScript and Story Stylesheet.
 
 The format was developed together with **[Kindling](https://demggt-git.itch.io/kindling)**, an RPG-style interactive story. Kindling served as the test bench for every macro and is included in this repository as a worked example.
 
@@ -27,6 +29,8 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 
 ## Features
 
+- **One file, zero libraries.** The whole format is a single `format.js` (about 2,000 lines, 93 KB). The only external resource is the optional OpenDyslexic font, loaded from a CDN.
+- **Simple macro syntax** in curly braces, visually distinct from the story text.
 - **Variables** of type string, number and boolean. `$story` variables persist and are saved; `_temporary` variables live for one passage and are never saved.
 - **Conditions** with `is`, `is not`, `>`, `<`, `>=`, `<=`, combined with `and`, `or`, `nor`, with nested `{if}` blocks and conditions on **visit counts**.
 - **Randomness:** random integers and `XdY` dice rolls.
@@ -35,6 +39,7 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 - **Save system:** 8 `localStorage` slots, autosave (`always` or `tagged`), and export/import of saves as JSON files.
 - **Customizable bottom bar** and built-in settings: font size, serif / sans / OpenDyslexic, light and dark theme.
 - **Responsive layout** for desktop and mobile.
+- **Extensible:** per-story CSS, JavaScript and special passages, with no change to the format file.
 
 ## Quick start
 
@@ -43,16 +48,16 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 In Twine 2: **Twine → Story Formats → Add**, then paste
 
 ```
-[https://demggt-git.github.io/twine-story-format-kindling/myformat.js]
+https://YOUR-USERNAME.github.io/REPO-NAME/format.js
 ```
 
-and click **Add**. The format appears in the list as **myformat**.
+and click **Add**. The format appears in the list as **Example**.
 
 Or install it from a local copy: download `format.js`, serve it over `http://localhost`, and add that URL the same way.
 
 ### 2. Use it in a story
 
-Open a story, choose **Story → Details → Story Format → myformat**, write your passages and press **Build → Publish to File**. The result is a single, self-contained HTML file you can host anywhere, including itch.io.
+Open a story, choose **Story → Details → Story Format → Example**, write your passages and press **Build → Publish to File**. The result is a single, self-contained HTML file you can host anywhere, including itch.io.
 
 ### 3. Write your first passage in the Twine editor
 

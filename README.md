@@ -16,6 +16,7 @@
 <img src="docs/images/saves overlay.png" alt="The Save and Load window with an autosave and manual save slots" width="400" align="top">
 
 <br>
+<br>
 
 <img src="docs/images/settings_overlay.png" alt="The Settings window with font size, font, theme, fullscreen and quick-time event options" width="400" align="top">
 
@@ -35,15 +36,26 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 
 <img src="docs/images/Kindling_start.png" alt="Kindling start screen with a custom title menu" width="360" align="top">
 
+<br>
+
 <img src="docs/images/kindling_map_with_CSS.png" alt="Interactive city map built with custom CSS and HTML" width="320" align="top">
+
+<br>
 
 <img src="docs/images/kindling_appearance_sect.png" alt="Character creation with tabs and radio buttons" width="360" align="top">
 
+<br>
+
 <img src="docs/images/kindling_QTE.png" alt="Quick-time event with a draining bar and an unavailable option" width="360" align="top">
+
+<br>
 
 <img src="docs/images/kindling_inv.png" alt="Inventory overlay showing quest items" width="360" align="top">
 
-<img src="docs/images/kindling_modified_UIbar.png" alt="Customised bottom bar with Codex, Maps, Journal and Inventory" width="720">
+<br>
+
+<img src="docs/images/kindling_modified_UIbar.png" alt="Customised bottom bar with Codex, Maps, Journal and Inventory" width="420">
+
 
 <sub>Kindling uses the format's own macros plus custom CSS and HTML from the story's stylesheet.</sub>
 

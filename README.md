@@ -7,11 +7,14 @@
 [![Play the demo](https://img.shields.io/badge/play-Kindling_on_itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://demggt-git.itch.io/kindling)
 ![Twine](https://img.shields.io/badge/Twine-2.x-2b6cb0)
 ![Vanilla JS](https://img.shields.io/badge/vanilla-HTML5%20%2B%20CSS3%20%2B%20JS-f7df1e)
-![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
-![Version](https://img.shields.io/badge/version-0.1.67-informational)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-<img src="docs/images/kindling-screenshots.png" alt="Screenshots of Kindling, the test story built with this format" width="820">
+<img src="docs/images/passage_screen.png" alt="A passage in the default look of the story format, with the bottom bar open" width="820">
+
+<br>
+
+<img src="docs/images/saves_overlay.png" alt="The Save and Load window with an autosave and manual save slots" width="400" align="top">
+<img src="docs/images/settings_overlay.png" alt="The Settings window with font size, font, theme, fullscreen and quick-time event options" width="400" align="top">
 
 </div>
 

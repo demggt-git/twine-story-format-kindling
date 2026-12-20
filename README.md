@@ -7,7 +7,6 @@
 [![Play the demo](https://img.shields.io/badge/play-Kindling_on_itch.io-fa5c5c?logo=itchdotio&logoColor=white)](https://demggt-git.itch.io/kindling)
 ![Twine](https://img.shields.io/badge/Twine-2.x-2b6cb0)
 ![Vanilla JS](https://img.shields.io/badge/vanilla-HTML5%20%2B%20CSS3%20%2B%20JS-f7df1e)
-![License](https://img.shields.io/badge/license-MIT-blue)
 
 <img src="docs/images/passage_screen.png" alt="A passage in the default look of the story format, with the bottom bar open" width="820">
 

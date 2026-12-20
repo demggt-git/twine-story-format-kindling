@@ -82,10 +82,10 @@ The format was developed together with **[Kindling](https://demggt-git.itch.io/k
 
 ### 1. Add the format to Twine 2
 
-In Twine 2: **Twine → Story Formats → Add**, then paste
+In Twine 2: **Twine → Story Formats → Add**, then paste the link:
 
 ```
-[https://demggt-git.github.io/twine-story-format-kindling/myformat.js]
+https://demggt-git.github.io/twine-story-format-kindling/myformat.js
 ```
 
 and click **Add**. The format appears in the list as **myformat**.

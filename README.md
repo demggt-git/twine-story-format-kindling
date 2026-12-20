@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ A Custom Story Format for Twine 2
+# ✦ A Custom Story Format for Twine 2 ✦
 
 **A single-file story format with a general-purpose macro system for interactive fiction: variables, conditions, randomness mechanics, save/load and a customisable UI, with no JavaScript required from the author.**
 
